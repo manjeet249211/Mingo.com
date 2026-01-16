@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mingo Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="day">
+
+  <!-- 3D Gradient Background -->
+  <div class="bg-3d"></div>
+
+  <!-- Particle Layer -->
+  <canvas id="particles"></canvas>
+
+  <!-- Day / Night Toggle -->
+  <button class="mode-toggle" onclick="toggleMode()">🌙</button>
+
+  <!-- MAIN UI -->
+  <div class="container">
+    <div class="logo">
+      <span>M</span><span>i</span><span>n</span><span>g</span><span>o</span>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="query" placeholder="Search with Mingo...">
+      <button class="mic" onclick="startVoice()">🎤</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="search()">Mingo Search</button>
+      <button onclick="lucky()">I'm Feeling Lucky</button>
+    </div>
+  </div>
+
+  <!-- Lucky message -->
+  <div id="lucky-msg" class="lucky-msg"></div>
+  <!-- Footer -->
+<footer class="footer">
+  <p>© 2026 Mingo. All rights reserved.</p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
